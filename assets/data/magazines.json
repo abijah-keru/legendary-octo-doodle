@@ -1,4 +1,13 @@
 [
+    {
+    "id": "issue-05",
+    "title": "The Latest Concept",
+    "number": "05",
+    "date": "August 2026",
+    "coverImage": "assets/covers/issue-05.png",
+    "pdfUrl": "assets/pdfs/issue-05.pdf"
+  },
+
    {
     "id": "issue-04",
     "title": "The Latest Concept",
