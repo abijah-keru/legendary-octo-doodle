@@ -1,5 +1,12 @@
-[
-    {
+[  {
+    "id": "issue-06",
+    "title": "Latest Issue",
+    "pdfUrl": "assets/pdf/issue-06.pdf",
+    "coverImage": "assets/covers/issue-06.png",
+    "number": "06"
+}
+
+  {
     "id": "issue-05",
     "title": "The Latest Concept",
     "number": "05",
