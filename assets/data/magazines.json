@@ -1,11 +1,12 @@
-[  {
+[
+  {
     "id": "issue-06",
     "title": "Latest Issue",
-    "pdfUrl": "assets/pdf/issue-06.pdf",
+    "number": "06",
+    "date": "September 2026",
     "coverImage": "assets/covers/issue-06.png",
-    "number": "06"
-}
-
+    "pdfUrl": "assets/pdfs/issue-06.pdf"
+  },
   {
     "id": "issue-05",
     "title": "The Latest Concept",
@@ -14,8 +15,7 @@
     "coverImage": "assets/covers/issue-05.png",
     "pdfUrl": "assets/pdfs/issue-05.pdf"
   },
-
-   {
+  {
     "id": "issue-04",
     "title": "The Latest Concept",
     "number": "04",
